@@ -1,0 +1,191 @@
+/* ---------------------------------------------------- */
+/* 1. THIẾT LẬP CHUNG & TYPOGRAPHY */
+/* ---------------------------------------------------- */
+
+body {
+    font-family: 'Inter', sans-serif; /* Hoặc font hệ thống nếu bạn không liên kết font */
+    color: #333; /* Màu chữ chính: Xám đen */
+    line-height: 1.6;
+    background-color: #f8f8f8; /* Nền trang hơi xám nhạt */
+}
+
+a {
+    color: #333;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #000;
+}
+
+/* Định nghĩa màu chủ đạo nếu muốn dùng biến CSS */
+:root {
+    --bs-primary: #1e50ff; /* Xanh đậm cho badge */
+    --bs-danger: #dc3545; /* Đỏ cho giá */
+}
+
+/* Định hình lại badge NEW COLLECTION */
+.badge.text-bg-primary {
+    background-color: var(--bs-primary) !important;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* ---------------------------------------------------- */
+/* 2. HEADER VÀ NAVBAR */
+/* ---------------------------------------------------- */
+
+.navbar-brand {
+    font-size: 2rem !important;
+    font-weight: 900;
+}
+
+/* Tinh chỉnh Input Group (Ô tìm kiếm) để gọn và bo góc */
+.input-group.rounded-pill {
+    border-color: #ccc !important;
+}
+
+.input-group.rounded-pill .form-control {
+    box-shadow: none !important;
+}
+
+/* Đảm bảo Menu trên PC có khoảng cách đẹp */
+.navbar-nav .nav-link {
+    margin-right: 1.5rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    font-size: 0.95rem;
+}
+
+/* Hiệu ứng khi di chuột lên menu */
+.navbar-nav .nav-link:hover {
+    color: var(--bs-primary);
+}
+
+/* ---------------------------------------------------- */
+/* 2. HEADER VÀ NAVBAR */
+/* ---------------------------------------------------- */
+
+.navbar-brand {
+    font-size: 2rem !important;
+    font-weight: 900;
+}
+
+/* Tinh chỉnh Input Group (Ô tìm kiếm) để gọn và bo góc */
+.input-group.rounded-pill {
+    border-color: #ccc !important;
+}
+
+.input-group.rounded-pill .form-control {
+    box-shadow: none !important;
+}
+
+/* Đảm bảo Menu trên PC có khoảng cách đẹp */
+.navbar-nav .nav-link {
+    margin-right: 1.5rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    font-size: 0.95rem;
+}
+
+/* Hiệu ứng khi di chuột lên menu */
+.navbar-nav .nav-link:hover {
+    color: var(--bs-primary);
+}
+
+/* ---------------------------------------------------- */
+/* 4. DANH SÁCH SẢN PHẨM */
+/* ---------------------------------------------------- */
+
+.product-card {
+    background: #fff;
+    transition: transform 0.3s ease;
+}
+
+/* Hiệu ứng zoom nhẹ khi di chuột */
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08) !important;
+}
+
+.product-card img {
+    border-radius: 6px;
+}
+
+.product-card .card-body {
+    padding-top: 0.5rem !important;
+}
+
+.product-card .card-title {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Giá sản phẩm */
+.product-card .card-text {
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+/* Icon Yêu thích (Tim) */
+.product-card .fa-heart {
+    opacity: 0; /* Mặc định ẩn */
+    transition: opacity 0.3s ease;
+    border: 1px solid #eee;
+    color: #555;
+    font-size: 0.8rem;
+}
+
+.product-card:hover .fa-heart {
+    opacity: 1; /* Hiện khi di chuột qua card */
+}
+
+/* Giá gạch ngang */
+.text-decoration-line-through {
+    font-size: 0.85rem;
+    color: #999 !important;
+}
+
+/* ---------------------------------------------------- */
+/* 5. TRANG LIÊN HỆ */
+/* ---------------------------------------------------- */
+
+.main-content-contact h1 {
+    font-weight: 300 !important; /* Dùng font mỏng cho tiêu đề lớn */
+}
+
+.main-content-contact h3 {
+    color: #000;
+    font-size: 1.5rem;
+    margin-top: 2rem;
+}
+
+.main-content-contact p {
+    margin-bottom: 0.5rem;
+}
+
+/* ---------------------------------------------------- */
+/* CSS Tùy chỉnh cho Banner (Hero Section) */
+/* ---------------------------------------------------- */
+
+/* Điều chỉnh hình ảnh banner bên trong thẻ <a> */
+.container-lg .row img.img-fluid {
+    /* Đảm bảo ảnh luôn chiếm 100% chiều rộng của cột chứa nó */
+    width: 100%; 
+    
+    /* Thiết lập chiều cao tự động theo tỷ lệ để ảnh không bị méo */
+    height: auto; 
+    
+    /* Đảm bảo ảnh không vượt ra ngoài khung container */
+    max-width: 100%;
+    
+    /* Thêm shadow nhẹ nếu cần (tùy chọn) */
+    /* box-shadow: 0 4px 12px rgba(0,0,0,0.1); */
+}
+
+/* Tinh chỉnh khu vực chứa banner */
+.container-lg .row {
+    overflow: hidden; /* Quan trọng để cắt bỏ phần tràn ra nếu có lỗi */
+}
